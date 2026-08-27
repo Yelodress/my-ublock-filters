@@ -214,3 +214,13 @@ ouest-france.fr##[id^="pub"]
 www.streetpress.com##.md\:block.hidden
 www.streetpress.com###CTAC_articlePostChapo
 www.streetpress.com###CTAC_headerBandeauButtonSupport
+
+!----------------------------------------------------Numerama------------------------------------------------------
+www.numerama.com##.didomi-host
+www.numerama.com##.aligned-right.notice-link
+www.numerama.com##div.mb-2:has(span:has-text(sponso))
+www.numerama.com##.optid-no-ads
+www.numerama.com##div.pb-3
+www.numerama.com##div.post-card:has(span:has-text(sponso))
+
+
