@@ -223,4 +223,10 @@ www.numerama.com##.optid-no-ads
 www.numerama.com##div.pb-3
 www.numerama.com##div.post-card:has(span:has-text(sponso))
 
+!----------------------------------------------------Wiki-masters------------------------------------------------------
+www.wiki-masters.com##section[aria-labelledby="pro-subscription-heading"]
+www.wiki-masters.com##section[aria-labelledby="wb-shop-heading"]
+www.wiki-masters.com##button:has-text(/Rechargez \d+ paquets/)
+www.wiki-masters.com##button[aria-label="Ouvrir la boutique WikiBidous"]:style(pointer-events: none !important)
+
 
